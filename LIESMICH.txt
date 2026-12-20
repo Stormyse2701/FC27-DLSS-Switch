@@ -1,0 +1,17 @@
+FC 27 DLSS Switch 1.4.3
+
+1. Spiel und alte Switch-Version beenden, auch unten rechts im Infobereich.
+2. Den Ordner FC27_DLSS_Switch aus der ZIP neben FC27.exe legen. Den Unterordner files darin lassen.
+3. FC27_DLSS_Switch.exe starten und die Windows-Administratorabfrage bestätigen. Beim ersten Start prüft die EXE die NVIDIA-Dateien und ergänzt fehlende Komponenten. Für AMD und Intel nutzt sie FSR 3 aus dem Spiel.
+4. FC 27 über den FC Live Editor für eine Offline-Partie starten. Strg + F4 öffnet das Menü.
+
+Controller mit XInput
+LT + RT + View etwa 0,8 Sekunden halten. Loslassen, Sticks zentrieren und auf den weißen Rahmen warten. Linker Stick oder Steuerkreuz zur Auswahl, A zum Bestätigen und B zum Schließen. Wenn Windows den Fokus verweigert, kann das Menü einmal automatisch in seine eigene Titelleiste klicken und den Mauszeiger zurücksetzen. ControllerTitleClick=0 deaktiviert diese Hilfe.
+
+Strg + F5 schaltet Upscaling um. F6 bis F9 mit Strg wählen Ultra Performance, Performance, Balanced oder Quality. Strg + F10 wählt DLAA oder Native AA. Strg + F11 zeigt den Status. Strg + F12 wechselt bei NVIDIA zwischen DLSS und FSR 3.
+
+Nur offline. Windows 10/11 x64, FC 27, FC Live Editor und Administratorrechte erforderlich. DLSS benötigt eine kompatible RTX-Karte. Das Programm ändert Grafikeinstellungen im Arbeitsspeicher des laufenden Spiels. Keine Frame Generation, kein ReShade nötig. Bei Sicherheitswarnungen den Schutz eingeschaltet lassen und die Meldung prüfen.
+
+Die INI wird beim ersten Start angelegt. Bei abweichenden DLLs stoppt die Einrichtung, ohne sie zu ersetzen. Für reinen FSR-3-Betrieb GPU=Other eintragen und die EXE neu starten. Alte Sicherungen aufheben.
+
+Zum Entfernen Spiel und Switch beenden. NVIDIA-files-added.txt listet nur neu ergänzte DLLs mit SHA-256-Prüfsumme auf. Nur unveränderte und nicht anderweitig benötigte Dateien dieser Liste entfernen. Danach den Switch-Ordner entfernen. Details und Lizenzen siehe README.md und files/licenses.
